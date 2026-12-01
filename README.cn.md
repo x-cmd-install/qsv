@@ -14,11 +14,11 @@ x install qsv
 
 ## 代码洞察
 
-合计: **433,815** 行代码（覆盖前 5 种语言、共 **336** 个文件）。
+合计: **434,287** 行代码（覆盖前 5 种语言、共 **336** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 315,279 | 34,528 | 29,200 | 254 |
+| Rust | 315,643 | 34,530 | 29,222 | 254 |
 | JavaScript | 32,239 | 42 | 11 | 11 |
 | Bash | 23,316 | 38 | 10 | 3 |
 | Json | 11,924 | 0 | 0 | 67 |
@@ -32,51 +32,51 @@ x install qsv
 
 ## 发布
 
-- **最新版本**: `30.0.0` (2026-11-15)
-- **最近提交**: 2026-11-30
+- **最新版本**: `30.0.0` (2026-11-30)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 18 个
 
 ## 流行度
 
-- **Star**: 3,895 · **Fork**: 118 · **开放 issue**: 966 · **贡献者**: 85
+- **Star**: 3,906 · **Fork**: 119 · **开放 issue**: 966 · **贡献者**: 86
 
 ## 累计统计
 
-- **发布数**: 241 · **已合并 PR**: 3786 · **开放 PR**: 2 · **已关闭 issue**: 945 · **开放 issue**: 21 · **提交数**: 18896
+- **发布数**: 241 · **已合并 PR**: 3793 · **开放 PR**: 0 · **已关闭 issue**: 945 · **开放 issue**: 21 · **提交数**: 18915
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 157 | 2 | 16 | 1 | 357 |
-| last60d | 2026-10-01 | 7 | 378 | 2 | 53 | 2 | 898 |
-| 90d | 2026-09-01 | 8 | 488 | 2 | 115 | 5 | 1324 |
-| last180d | 2026-06-03 | 11 | 945 | 2 | 211 | 12 | 2522 |
-| 360d | 2025-12-05 | 25 | 1636 | 2 | 264 | 12 | 6167 |
-| last720d | 2024-12-10 | 46 | 2192 | 2 | 430 | 17 | 7777 |
+| 30d | 2026-11-01 | 3 | 150 | 0 | 16 | 1 | 387 |
+| last60d | 2026-10-02 | 7 | 380 | 0 | 52 | 2 | 928 |
+| 90d | 2026-09-02 | 8 | 491 | 0 | 113 | 5 | 1354 |
+| last180d | 2026-06-04 | 11 | 947 | 0 | 210 | 12 | 2552 |
+| 360d | 2025-12-06 | 25 | 1640 | 0 | 263 | 12 | 6197 |
+| last720d | 2024-12-11 | 46 | 2196 | 0 | 430 | 17 | 7791 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [qsv-29.0.0-aarch64-apple-darwin.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-aarch64-apple-darwin.zip) | 315.0 MiB | `native/darwin/arm64` |
-| [qsv-29.0.0-aarch64-pc-windows-gnullvm.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-aarch64-pc-windows-gnullvm.zip) | 44.0 MiB | `native/win/arm64` |
-| [qsv-29.0.0-aarch64-pc-windows-msvc.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-aarch64-pc-windows-msvc.zip) | 51.0 MiB | `native/win/arm64` |
-| [qsv-29.0.0-aarch64-unknown-linux-gnu.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-aarch64-unknown-linux-gnu.zip) | 21.5 MiB | `native/linux/arm64/glibc` |
-| [qsv-29.0.0-aarch64-unknown-linux-musl.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-aarch64-unknown-linux-musl.zip) | 20.0 MiB | `native/linux/arm64/musl` |
-| [qsv-29.0.0-geocode-index.rkyv](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-geocode-index.rkyv) | 14.7 MiB | `other` |
-| [qsv-29.0.0-geocode-index.rkyv.cities1000](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-geocode-index.rkyv.cities1000) | 41.4 MiB | `other` |
-| [qsv-29.0.0-geocode-index.rkyv.cities1000.sz](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-geocode-index.rkyv.cities1000.sz) | 21.0 MiB | `other` |
-| [qsv-29.0.0-geocode-index.rkyv.cities15000](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-geocode-index.rkyv.cities15000) | 14.7 MiB | `other` |
-| [qsv-29.0.0-geocode-index.rkyv.cities15000.sz](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-geocode-index.rkyv.cities15000.sz) | 7.1 MiB | `other` |
-| [qsv-29.0.0-powerpc64le-unknown-linux-gnu.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-powerpc64le-unknown-linux-gnu.zip) | 25.2 MiB | `other` |
-| [qsv-29.0.0-s390x-unknown-linux-gnu.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-s390x-unknown-linux-gnu.zip) | 27.6 MiB | `other` |
-| [qsv-29.0.0-x86_64-pc-windows-gnu.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-x86_64-pc-windows-gnu.zip) | 127.5 MiB | `native/win/x64` |
-| [qsv-29.0.0-x86_64-pc-windows-msvc.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-x86_64-pc-windows-msvc.zip) | 393.1 MiB | `native/win/x64` |
-| [qsv-29.0.0-x86_64-unknown-linux-gnu.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-x86_64-unknown-linux-gnu.zip) | 412.7 MiB | `native/linux/x64/glibc` |
-| [qsv-29.0.0-x86_64-unknown-linux-musl.zip](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-x86_64-unknown-linux-musl.zip) | 56.8 MiB | `native/linux/x64/musl` |
-| [qsv-data-wrangling-29.0.2.plugin](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-data-wrangling-29.0.2.plugin) | 95.7 KiB | `other` |
-| [qsv-mcp-server-29.0.2.mcpb](https://github.com/dathere/qsv/releases/download/29.0.0/qsv-mcp-server-29.0.2.mcpb) | 5.7 MiB | `other` |
+| [qsv-30.0.0-aarch64-apple-darwin.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-apple-darwin.zip) | 327.6 MiB | `native/darwin/arm64` |
+| [qsv-30.0.0-aarch64-pc-windows-gnullvm.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-pc-windows-gnullvm.zip) | 46.0 MiB | `native/win/arm64` |
+| [qsv-30.0.0-aarch64-pc-windows-msvc.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-pc-windows-msvc.zip) | 53.3 MiB | `native/win/arm64` |
+| [qsv-30.0.0-aarch64-unknown-linux-gnu.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-unknown-linux-gnu.zip) | 22.2 MiB | `native/linux/arm64/glibc` |
+| [qsv-30.0.0-aarch64-unknown-linux-musl.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-unknown-linux-musl.zip) | 20.7 MiB | `native/linux/arm64/musl` |
+| [qsv-30.0.0-geocode-index.rkyv](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-geocode-index.rkyv) | 14.7 MiB | `other` |
+| [qsv-30.0.0-geocode-index.rkyv.cities1000](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-geocode-index.rkyv.cities1000) | 41.4 MiB | `other` |
+| [qsv-30.0.0-geocode-index.rkyv.cities1000.sz](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-geocode-index.rkyv.cities1000.sz) | 21.1 MiB | `other` |
+| [qsv-30.0.0-geocode-index.rkyv.cities15000](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-geocode-index.rkyv.cities15000) | 14.7 MiB | `other` |
+| [qsv-30.0.0-geocode-index.rkyv.cities15000.sz](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-geocode-index.rkyv.cities15000.sz) | 7.1 MiB | `other` |
+| [qsv-30.0.0-powerpc64le-unknown-linux-gnu.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-powerpc64le-unknown-linux-gnu.zip) | 26.0 MiB | `other` |
+| [qsv-30.0.0-s390x-unknown-linux-gnu.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-s390x-unknown-linux-gnu.zip) | 28.6 MiB | `other` |
+| [qsv-30.0.0-x86_64-pc-windows-gnu.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-x86_64-pc-windows-gnu.zip) | 133.6 MiB | `native/win/x64` |
+| [qsv-30.0.0-x86_64-pc-windows-msvc.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-x86_64-pc-windows-msvc.zip) | 408.4 MiB | `native/win/x64` |
+| [qsv-30.0.0-x86_64-unknown-linux-gnu.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-x86_64-unknown-linux-gnu.zip) | 429.0 MiB | `native/linux/x64/glibc` |
+| [qsv-30.0.0-x86_64-unknown-linux-musl.zip](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-x86_64-unknown-linux-musl.zip) | 58.9 MiB | `native/linux/x64/musl` |
+| [qsv-data-wrangling-30.0.0.plugin](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-data-wrangling-30.0.0.plugin) | 95.7 KiB | `other` |
+| [qsv-mcp-server-30.0.0.mcpb](https://github.com/dathere/qsv/releases/download/30.0.0/qsv-mcp-server-30.0.0.mcpb) | 5.7 MiB | `other` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ qsv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T11:07:15Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:22:24Z._
