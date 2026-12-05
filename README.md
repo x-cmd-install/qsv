@@ -38,22 +38,22 @@ Total: **435,752** lines of code across **336** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,932 · **Forks**: 120 · **Open issues**: 966 · **Contributors**: 87
+- **Stars**: 3,936 · **Forks**: 121 · **Open issues**: 966 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 3805 · **Open PRs**: 0 · **Closed issues**: 945 · **Open issues**: 21 · **Commits**: 18929
+- **Releases**: 241 · **Merged PRs**: 3806 · **Open PRs**: 0 · **Closed issues**: 945 · **Open issues**: 21 · **Commits**: 18931
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 148 | 0 | 15 | 1 | 412 |
-| last60d | 2026-10-05 | 7 | 372 | 0 | 45 | 2 | 953 |
-| 90d | 2026-09-05 | 8 | 496 | 0 | 107 | 5 | 1379 |
-| last180d | 2026-06-07 | 11 | 948 | 0 | 210 | 12 | 2577 |
-| 360d | 2025-12-09 | 24 | 1644 | 0 | 260 | 12 | 6222 |
-| last720d | 2024-12-14 | 46 | 2205 | 0 | 429 | 17 | 7787 |
+| 30d | 2026-11-05 | 2 | 149 | 0 | 13 | 1 | 414 |
+| last60d | 2026-10-06 | 6 | 365 | 0 | 42 | 2 | 955 |
+| 90d | 2026-09-06 | 8 | 495 | 0 | 106 | 4 | 1381 |
+| last180d | 2026-06-08 | 10 | 947 | 0 | 210 | 12 | 2579 |
+| 360d | 2025-12-10 | 24 | 1643 | 0 | 258 | 12 | 6224 |
+| last720d | 2024-12-15 | 46 | 2206 | 0 | 429 | 17 | 7776 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for qsv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:41:53Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:13:22Z._
