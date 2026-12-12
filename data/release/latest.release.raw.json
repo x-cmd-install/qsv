@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 343559682,
       "digest": "sha256:96c1af729e4415ae554fba3937995f5facabebc5efc2f35be975a04fda05c5ad",
-      "download_count": 249,
+      "download_count": 252,
       "created_at": "2026-11-30T06:51:17Z",
       "updated_at": "2026-11-30T06:51:32Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-apple-darwin.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 55904466,
       "digest": "sha256:2364c60dc469c99c5043961204f4e7a898d4f9c5d102fe444d567fcb270ea314",
-      "download_count": 69,
+      "download_count": 72,
       "created_at": "2026-11-30T05:53:25Z",
       "updated_at": "2026-11-30T05:53:28Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-pc-windows-msvc.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 23296089,
       "digest": "sha256:8b151e53852b9a2aac628098984be18fc25724daede37ba04e797e3fcd483d0b",
-      "download_count": 78,
+      "download_count": 79,
       "created_at": "2026-11-30T05:31:03Z",
       "updated_at": "2026-11-30T05:31:04Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-unknown-linux-gnu.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 21710173,
       "digest": "sha256:fd326d322f3a0b39a3f441988b6971b5458eb7935ec661241c67def7798453db",
-      "download_count": 50,
+      "download_count": 53,
       "created_at": "2026-11-30T05:15:21Z",
       "updated_at": "2026-11-30T05:15:22Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-unknown-linux-musl.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 15458920,
       "digest": "sha256:c032297d2d66bdc0c822a30b6596bfbc962255373ed5ef1dcadc3308e21eaee7",
-      "download_count": 385,
+      "download_count": 413,
       "created_at": "2026-11-30T04:49:46Z",
       "updated_at": "2026-11-30T04:49:50Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-geocode-index.rkyv.cities15000"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 7477230,
       "digest": "sha256:95135549f842ced7d05c0ea48bffe1b348dc404be997bdb6213cec101b0761a4",
-      "download_count": 403,
+      "download_count": 428,
       "created_at": "2026-11-30T04:49:46Z",
       "updated_at": "2026-11-30T04:49:49Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-geocode-index.rkyv.cities15000.sz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 140125567,
       "digest": "sha256:461b93467c8f60407a3714e754f319c6a179a226734fe6a38be0b529930fdd27",
-      "download_count": 113,
+      "download_count": 114,
       "created_at": "2026-11-30T05:54:37Z",
       "updated_at": "2026-11-30T05:54:41Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-x86_64-pc-windows-gnu.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 428244794,
       "digest": "sha256:874691f0704817ecc9f90ef6966a6a4e700a82ce1087e0bb583edfb9a616e187",
-      "download_count": 563,
+      "download_count": 576,
       "created_at": "2026-11-30T08:52:41Z",
       "updated_at": "2026-11-30T08:52:56Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-x86_64-pc-windows-msvc.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 449877665,
       "digest": "sha256:a726a562d4e39452d01c5db43ec994fdeb4e71d3fe32a9404e18cdb96fa02866",
-      "download_count": 2880,
+      "download_count": 2921,
       "created_at": "2026-11-30T08:08:43Z",
       "updated_at": "2026-11-30T08:08:58Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-x86_64-unknown-linux-gnu.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 61807656,
       "digest": "sha256:2cc5c4f8deeac79bed2d0148e12c7196caa2bb75b31247b22ef9fa9181b5638e",
-      "download_count": 646,
+      "download_count": 742,
       "created_at": "2026-11-30T05:32:41Z",
       "updated_at": "2026-11-30T05:32:44Z",
       "browser_download_url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-x86_64-unknown-linux-musl.zip"
