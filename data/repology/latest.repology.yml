@@ -1,63 +1,11 @@
-- repo: arch
-  subrepo: extra
-  srcname: qsv
-  binname: qsv
-  visiblename: qsv
-  version: 29.0.0
-  origversion: 29.0.0-1
-  status: newest
-  summary: quicksilver data-wrangling toolkit (fork of xsv) for tabular data such as CSV
-  licenses:
-    - MIT
-    - Unlicense
-- repo: homebrew
-  srcname: qsv
-  visiblename: qsv
-  version: 29.0.0
-  origversion: null
-  status: newest
-  summary: Ultra-fast CSV data-wrangling toolkit
-- repo: homebrew
-  srcname: qsv
-  visiblename: qsv
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Ultra-fast CSV data-wrangling toolkit
-- repo: macports
-  srcname: textproc/qsv
-  binname: qsv
-  visiblename: qsv
-  version: 29.0.0
-  origversion: null
-  status: newest
-  summary: Ultra-fast CSV data-wrangling CLI toolkit
-  maintainers:
-    - herbygillot@github
-  licenses:
-    - MIT
-  categories:
-    - textproc
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: qsv
-  binname: qsv
-  visiblename: qsv
-  version: 28.0.0
-  origversion: 28.0.0-2
-  status: outdated
-  summary: quicksilver data-wrangling toolkit (fork of xsv) for tabular data such as CSV
-  licenses:
-    - MIT
-    - Unlicense
 - repo: manjaro_testing
   subrepo: extra
   srcname: qsv
   binname: qsv
   visiblename: qsv
-  version: 28.0.0
-  origversion: 28.0.0-2
-  status: outdated
+  version: 30.0.0
+  origversion: 30.0.0-1
+  status: newest
   summary: quicksilver data-wrangling toolkit (fork of xsv) for tabular data such as CSV
   licenses:
     - MIT
@@ -67,8 +15,8 @@
   srcname: qsv
   binname: qsv
   visiblename: qsv
-  version: 29.0.0
-  origversion: 29.0.0-1
+  version: 30.0.0
+  origversion: 30.0.0-1
   status: newest
   summary: quicksilver data-wrangling toolkit (fork of xsv) for tabular data such as CSV
   licenses:
@@ -125,69 +73,129 @@
   licenses:
     - MIT
     - Unlicense
-- repo: nix_stable_26_05
+- repo: arch
+  subrepo: extra
   srcname: qsv
+  binname: qsv
   visiblename: qsv
-  version: 20.1.0
-  origversion: null
-  status: outdated
-  summary: CSVs sliced, diced & analyzed
-  maintainers:
-    - detroyejr@outlook.com
-    - bakalolka@gmail.com
+  version: 30.0.0
+  origversion: 30.0.0-1
+  status: newest
+  summary: quicksilver data-wrangling toolkit (fork of xsv) for tabular data such as CSV
   licenses:
     - MIT
     - Unlicense
-- repo: nix_stable_26_05
-  srcname: qsvlite
-  visiblename: qsv
-  version: 20.1.0
-  origversion: null
-  status: outdated
-  summary: CSVs sliced, diced & analyzed
-  maintainers:
-    - detroyejr@outlook.com
-    - bakalolka@gmail.com
-  licenses:
-    - MIT
-    - Unlicense
-- repo: nix_unstable
+- repo: homebrew
   srcname: qsv
   visiblename: qsv
-  version: 28.0.0
+  version: 30.0.0
   origversion: null
-  status: outdated
-  summary: CSVs sliced, diced & analyzed
-  maintainers:
-    - detroyejr@outlook.com
-    - bakalolka@gmail.com
-- repo: nix_unstable
-  srcname: qsvlite
+  status: newest
+  summary: Ultra-fast CSV data-wrangling toolkit
+- repo: homebrew
+  srcname: qsv
   visiblename: qsv
-  version: 28.0.0
+  version: HEAD
   origversion: null
-  status: outdated
-  summary: CSVs sliced, diced & analyzed
+  status: rolling
+  summary: Ultra-fast CSV data-wrangling toolkit
+- repo: macports
+  srcname: textproc/qsv
+  binname: qsv
+  visiblename: qsv
+  version: 30.0.0
+  origversion: null
+  status: newest
+  summary: Ultra-fast CSV data-wrangling CLI toolkit
   maintainers:
-    - detroyejr@outlook.com
-    - bakalolka@gmail.com
-- repo: parabola
+    - herbygillot@github
+  licenses:
+    - MIT
+  categories:
+    - textproc
+- repo: manjaro_stable
   subrepo: extra
   srcname: qsv
   binname: qsv
   visiblename: qsv
   version: 28.0.0
-  origversion: 28.0.0-1
+  origversion: 28.0.0-2
   status: outdated
   summary: quicksilver data-wrangling toolkit (fork of xsv) for tabular data such as CSV
   licenses:
     - MIT
     - Unlicense
+- repo: nix_stable_26_05
+  srcname: qsv
+  visiblename: qsv
+  version: 20.1.0
+  origversion: null
+  status: outdated
+  summary: CSVs sliced, diced & analyzed
+  maintainers:
+    - detroyejr@outlook.com
+    - bakalolka@gmail.com
+  licenses:
+    - MIT
+    - Unlicense
+- repo: nix_stable_26_05
+  srcname: qsvlite
+  visiblename: qsv
+  version: 20.1.0
+  origversion: null
+  status: outdated
+  summary: CSVs sliced, diced & analyzed
+  maintainers:
+    - detroyejr@outlook.com
+    - bakalolka@gmail.com
+  licenses:
+    - MIT
+    - Unlicense
+- repo: nix_stable_26_11
+  srcname: qsv
+  visiblename: qsv
+  version: 28.0.0
+  origversion: null
+  status: outdated
+  summary: CSVs sliced, diced & analyzed
+  maintainers:
+    - detroyejr@outlook.com
+    - bakalolka@gmail.com
+- repo: nix_stable_26_11
+  srcname: qsvlite
+  visiblename: qsv
+  version: 28.0.0
+  origversion: null
+  status: outdated
+  summary: CSVs sliced, diced & analyzed
+  maintainers:
+    - detroyejr@outlook.com
+    - bakalolka@gmail.com
+- repo: nix_unstable
+  srcname: qsv
+  visiblename: qsv
+  version: 28.0.0
+  origversion: null
+  status: outdated
+  summary: CSVs sliced, diced & analyzed
+  maintainers:
+    - detroyejr@outlook.com
+    - bakalolka@gmail.com
+- repo: nix_unstable
+  srcname: qsvlite
+  visiblename: qsv
+  version: 28.0.0
+  origversion: null
+  status: outdated
+  summary: CSVs sliced, diced & analyzed
+  maintainers:
+    - detroyejr@outlook.com
+    - bakalolka@gmail.com
 - repo: scoop
   subrepo: main
   binname: qsv
   visiblename: qsv
-  version: 29.0.0
+  version: 30.0.0
   origversion: null
   status: newest
   licenses:
