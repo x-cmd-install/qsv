@@ -33,27 +33,27 @@ Total: **440,378** lines of code across **336** files in the top 5 languages.
 ## Release
 
 - **Latest**: `30.0.0` (2026-11-30)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 3,929 · **Forks**: 126 · **Open issues**: 969 · **Contributors**: 88
+- **Stars**: 3,928 · **Forks**: 126 · **Open issues**: 969 · **Contributors**: 88
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 3843 · **Open PRs**: 0 · **Closed issues**: 949 · **Open issues**: 20 · **Commits**: 18982
+- **Releases**: 241 · **Merged PRs**: 3843 · **Open PRs**: 0 · **Closed issues**: 949 · **Open issues**: 20 · **Commits**: 18983
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 125 | 0 | 14 | 1 | 291 |
-| last60d | 2026-10-16 | 5 | 328 | 0 | 39 | 2 | 800 |
-| 90d | 2026-09-16 | 7 | 492 | 0 | 88 | 3 | 1237 |
-| last180d | 2026-06-18 | 9 | 938 | 0 | 207 | 11 | 2431 |
-| 360d | 2025-12-20 | 24 | 1659 | 0 | 256 | 12 | 6004 |
-| last720d | 2024-12-25 | 46 | 2226 | 0 | 426 | 16 | 7742 |
+| 30d | 2026-11-16 | 1 | 123 | 0 | 14 | 1 | 292 |
+| last60d | 2026-10-17 | 5 | 327 | 0 | 36 | 2 | 801 |
+| 90d | 2026-09-17 | 7 | 487 | 0 | 83 | 3 | 1238 |
+| last180d | 2026-06-19 | 9 | 923 | 0 | 206 | 11 | 2432 |
+| 360d | 2025-12-21 | 24 | 1654 | 0 | 256 | 12 | 6005 |
+| last720d | 2024-12-26 | 46 | 2226 | 0 | 426 | 16 | 7732 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for qsv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:44:04Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:19:15Z._
