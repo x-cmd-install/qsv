@@ -14,11 +14,11 @@ x install qsv
 
 ## Code insight
 
-Total: **443,009** lines of code across **336** files in the top 5 languages.
+Total: **443,062** lines of code across **336** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 323,203 | 35,037 | 29,771 | 254 |
+| Rust | 323,256 | 35,040 | 29,777 | 254 |
 | JavaScript | 32,239 | 42 | 11 | 11 |
 | Bash | 23,316 | 38 | 10 | 3 |
 | Json | 11,924 | 0 | 0 | 67 |
@@ -38,22 +38,22 @@ Total: **443,009** lines of code across **336** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,934 · **Forks**: 132 · **Open issues**: 973 · **Contributors**: 92
+- **Stars**: 3,936 · **Forks**: 133 · **Open issues**: 973 · **Contributors**: 92
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 3871 · **Open PRs**: 1 · **Closed issues**: 953 · **Open issues**: 20 · **Commits**: 19017
+- **Releases**: 241 · **Merged PRs**: 3872 · **Open PRs**: 1 · **Closed issues**: 953 · **Open issues**: 20 · **Commits**: 19018
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 113 | 1 | 11 | 1 | 278 |
-| last60d | 2026-10-25 | 4 | 275 | 1 | 38 | 1 | 673 |
-| 90d | 2026-09-25 | 7 | 497 | 1 | 80 | 3 | 1249 |
-| last180d | 2026-06-27 | 9 | 907 | 1 | 206 | 11 | 2372 |
-| 360d | 2025-12-29 | 23 | 1650 | 1 | 257 | 12 | 5920 |
-| last720d | 2025-01-03 | 46 | 2240 | 1 | 423 | 16 | 7710 |
+| 30d | 2026-11-25 | 1 | 109 | 1 | 11 | 1 | 281 |
+| last60d | 2026-10-26 | 4 | 270 | 1 | 37 | 1 | 676 |
+| 90d | 2026-09-26 | 7 | 491 | 1 | 78 | 3 | 1252 |
+| last180d | 2026-06-28 | 9 | 902 | 1 | 206 | 11 | 2375 |
+| 360d | 2025-12-30 | 23 | 1649 | 1 | 256 | 12 | 5923 |
+| last720d | 2025-01-04 | 46 | 2240 | 1 | 423 | 16 | 7695 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for qsv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:03:44Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:30:46Z._
