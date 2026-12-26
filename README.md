@@ -14,11 +14,11 @@ x install qsv
 
 ## Code insight
 
-Total: **443,062** lines of code across **336** files in the top 5 languages.
+Total: **443,694** lines of code across **336** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 323,256 | 35,040 | 29,777 | 254 |
+| Rust | 323,891 | 35,043 | 29,838 | 254 |
 | JavaScript | 32,239 | 42 | 11 | 11 |
 | Bash | 23,316 | 38 | 10 | 3 |
 | Json | 11,924 | 0 | 0 | 67 |
@@ -33,27 +33,27 @@ Total: **443,062** lines of code across **336** files in the top 5 languages.
 ## Release
 
 - **Latest**: `30.0.0` (2026-11-30)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 3,936 · **Forks**: 133 · **Open issues**: 973 · **Contributors**: 92
+- **Stars**: 3,937 · **Forks**: 133 · **Open issues**: 973 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 3872 · **Open PRs**: 1 · **Closed issues**: 953 · **Open issues**: 20 · **Commits**: 19018
+- **Releases**: 241 · **Merged PRs**: 3880 · **Open PRs**: 0 · **Closed issues**: 953 · **Open issues**: 20 · **Commits**: 19029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 109 | 1 | 11 | 1 | 281 |
-| last60d | 2026-10-26 | 4 | 270 | 1 | 37 | 1 | 676 |
-| 90d | 2026-09-26 | 7 | 491 | 1 | 78 | 3 | 1252 |
-| last180d | 2026-06-28 | 9 | 902 | 1 | 206 | 11 | 2375 |
-| 360d | 2025-12-30 | 23 | 1649 | 1 | 256 | 12 | 5923 |
-| last720d | 2025-01-04 | 46 | 2240 | 1 | 423 | 16 | 7695 |
+| 30d | 2026-11-26 | 1 | 115 | 0 | 11 | 1 | 302 |
+| last60d | 2026-10-27 | 4 | 268 | 0 | 23 | 1 | 697 |
+| 90d | 2026-09-27 | 7 | 494 | 0 | 75 | 3 | 1273 |
+| last180d | 2026-06-29 | 9 | 900 | 0 | 205 | 11 | 2396 |
+| 360d | 2025-12-31 | 23 | 1654 | 0 | 256 | 12 | 5944 |
+| last720d | 2025-01-05 | 46 | 2245 | 0 | 422 | 16 | 7702 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for qsv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:30:46Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:59:49Z._
